@@ -21,7 +21,7 @@ Type any trading topic (like *journal*, *gold*, or *price action*) in our group 
 2️⃣ Type any trading resource keyword in our group (e.g., *journal*, *risk*, *gold*, *batch*).
 3️⃣ Tap the file button to download your free resource immediately!
 
-💬 Need mentorship? DM @royalknighttrader.or @rkdacchu """
+💬 Need mentorship? DM @royalknighttrader.or @rkdacchu"""
 
 ○ Available Commands
      
