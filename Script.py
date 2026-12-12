@@ -15,6 +15,7 @@ Type any trading topic (like *journal*, *gold*, or *price action*) in our group 
 😎 Powered by @royalknighttrader
 
 ©️ Maintained By @rkdacchu"""
+  
     HELP_TXT = """📚 **How to Use Royal Knight Traders Bot**
 
 1️⃣ Join our official channel: @royalknighttrader
