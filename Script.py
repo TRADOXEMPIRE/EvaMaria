@@ -14,7 +14,7 @@ Type any trading topic (like *journal*, *gold*, or *price action*) in our group 
 
 😎 Powered by @royalknighttrader
 
-©️ Maintained By @rkdacchu """
+©️ Maintained By @rkdacchu"""
     HELP_TXT = """📚 **How to Use Royal Knight Traders Bot**
 
 1️⃣ Join our official channel: @royalknighttrader
@@ -45,7 +45,7 @@ We help traders master Forex, Crypto, and Gold with disciplined risk management 
 
 🎯 **Motto:** LEARN | EXECUTE | CONQUER
 📢 **Channel:** @royalknighttrader
-📸 **Instagram:** @royalknighttrader or @rkdacchu """
+📸 **Instagram:** @royalknighttrader or @rkdacchu"""
 
     SOURCE_TXT = """<b>NOTE:</b>
 - Eva Maria is a open source project. 
