@@ -1,25 +1,27 @@
 class script(object):
-    START_TXT = """Yo...Yo...ANURAG {} 💖
-I'm Powerful Auto-Filter Bot You Can Use Me As A Auto-filter in Your Group
+    START_TXT = """👋 Hello {},
 
-Its Easy To Use Me; Just Add Me To Your Group As Admin, 
-Thats All, i will Provide Movies There...🤓🤪
+Welcome to **Royal Knight Traders Official Bot**!
+📊 **LEARN | EXECUTE | CONQUER**
+
+Type any trading topic (like *journal*, *gold*, or *price action*) in our group to get free PDFs, templates, and strategy guides.
+
+🚀 **New Batch Starts Monday!** DM @royalknighttrader to enroll."""
+
 
 
 ⚠️More Help Check Help Button Below
 
-😎 Powered by @MOVIES_ZILAA
+😎 Powered by @royalknighttrader
 
-©️ Maintained By @GuruBhai11"""
-    HELP_TXT = """
-    🙋🏻‍♂️   Hellooo  {} 🤓
+©️ Maintained By @rkdacchu """
+    HELP_TXT = """📚 **How to Use Royal Knight Traders Bot**
 
-○  Tutorial video is here @sources_cods
+1️⃣ Join our official channel: @royalknighttrader
+2️⃣ Type any trading resource keyword in our group (e.g., *journal*, *risk*, *gold*, *batch*).
+3️⃣ Tap the file button to download your free resource immediately!
 
-○  it's Note Complicated...🤓
-
-○  Search using inline mode
-This methord works on any chat, Just type @Filters_Ro_Bot and then leave a space and search any movie you want...
+💬 Need mentorship? DM @royalknighttrader.or @rkdacchu """
 
 ○ Available Commands
      
@@ -34,16 +36,17 @@ This methord works on any chat, Just type @Filters_Ro_Bot and then leave a space
 
 ○Dont Spam Me...🤒
 
-😎 Powered by @MOVIES_ZILAA
+😎 Powered by @royalknighttrader
 
-©️ Maintained By @GuruBhai11"""
-    ABOUT_TXT = """✯ 𝙼𝚈 𝙽𝙰𝙼𝙴: {}
-✯ 𝙲𝚁𝙴𝙰𝚃𝙾𝚁: <a href=https://t.me/Am_RoBots>ᴀᴍ_ᴛᴇᴄʜ</a>
-✯ 𝙻𝙸𝙱𝚁𝙰𝚁𝚈: 𝙿𝚈𝚁𝙾𝙶𝚁𝙰𝙼
-✯ 𝙻𝙰𝙽𝙶𝚄𝙰𝙶𝙴: 𝙿𝚈𝚃𝙷𝙾𝙽 𝟹
-✯ 𝙳𝙰𝚃𝙰 𝙱𝙰𝚂𝙴: 𝙼𝙾𝙽𝙶𝙾 𝙳𝙱
-✯ 𝙱𝙾𝚃 𝚂𝙴𝚁𝚅𝙴𝚁: 𝙷𝙴𝚁𝙾𝙺𝚄
-✯ 𝙱𝚄𝙸𝙻𝙳 𝚂𝚃𝙰𝚃𝚄𝚂: v1.0.1 [ 𝙱𝙴𝚃𝙰 ]"""
+©️ Maintained By @rkdacchu"""
+    ABOUT_TXT = """⚔️ **About Royal Knight Traders**
+
+We help traders master Forex, Crypto, and Gold with disciplined risk management and real price action.
+
+🎯 **Motto:** LEARN | EXECUTE | CONQUER
+📢 **Channel:** @royalknighttrader
+📸 **Instagram:** @royalknighttrader or @rkdacchu """
+
     SOURCE_TXT = """<b>NOTE:</b>
 - Eva Maria is a open source project. 
 - Source - https://github.com/8769ANURAG/EvaMaria  
