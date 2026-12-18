@@ -10,3 +10,4 @@ RUN pip3 install --no-cache-dir -U pip && pip3 install --no-cache-dir -r require
 COPY . /EvaMaria
 
 CMD ["python3", "bot.py"]
+
